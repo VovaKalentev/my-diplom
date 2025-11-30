@@ -1,0 +1,64 @@
+export type TReportFormValues = {
+  advanced_id: string[];
+  trip_title: string;
+  trip_id: string;
+  submit_date: string;
+  sender_name: string;
+  task: string;
+  cities: string;
+  km_manual: string;
+  km_actual: string;
+  km_link: string;
+  travel_cost: string;
+  travel_cost_ref: string;
+  travel_cost_dif: string;
+  check_in: string;
+  check_out: string;
+  nights: string;
+  hotel_ref: string;
+  hotel_cost: string;
+  hotel_dif: string;
+  supplies: { name: string; cost: string; }[];
+  supplies_cost: string;
+  people_number:string;
+  people_full_names:string[][];
+  food_cost: string;
+  food_cost_ref: string;
+  food_cost_dif: string;
+  receivers: string[];
+  total_cost: string;
+  file: (string | null)[];
+  bitrix_deals: string;
+  bitrix_deal_titles: string;
+};
+
+export type TReportResponse = {
+  success: boolean;
+  data: TReportData[];
+};
+
+export type TReportData = {
+  id: string;
+  advanced_id: string;
+  trip: string;
+  trip_id: string;
+  trip_title: string;
+  submit_date: string;
+  sender_name: string;
+  task: string;
+  cities: string;
+  km: string;
+  travel_cost: string;
+  travel_cost_ref: string;
+  stay_dates: string;
+  hotel_ref: string;
+  hotel_cost: string;
+  supplies: string;
+  supplies_cost: string;
+  receivers: string;
+  total_cost: string;
+  //bitrix_deals: string;
+  //bitrix_deal_titles: string;
+  comment: string;
+  status: string;
+};
